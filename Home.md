@@ -8,7 +8,7 @@ Taro 是一套遵循 React 语法规范的多端开发解决方案，但是目�
 
 Flex 是 Flexible Box 的缩写，意为"弹性布局"，用来为盒子模型提供最大的灵活性，任何一个容器都可以被指定为 Flex 布局。Flex 布局，可以简便、完整、响应式地实现各种页面布局，且在除了 IE 之外的浏览器上都表现良好。
 
-![CanIUse](../flexbox-demo/rn_temp/asset/CanIUse.png)
+![CanIUse](./CanIUse.png)
 
 尽管 Flex 布局在 web 端可以在各个浏览器端很好的适应，但是在 Taro 上使用 flexbox 去完成跨端开发之前，我们依旧还需要注意一些和常规开发中使用 flexbox 不同的要点。
 
